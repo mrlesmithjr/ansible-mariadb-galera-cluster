@@ -21,8 +21,8 @@ ansible-galaxy install mrlesmithjr.mariadb_galera_cluster
 
 | Platform | Versions |
 |----------|----------|
-| Ubuntu | 20.04, 22.04, 24.04 |
-| Debian | 11, 12, 13 |
+| Ubuntu | 22.04, 24.04 |
+| Debian | 12, 13 (13 needs `mariadb_version` 11.8 or later) |
 | Rocky Linux / RHEL | 8, 9, 10 |
 | Fedora | 39+ |
 

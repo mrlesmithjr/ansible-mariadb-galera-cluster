@@ -1,7 +1,7 @@
 ---
 mariadb_login_unix_socket: "/var/lib/mysql/mysql.sock"
 
-mariadb_redhat_repo: "https://mirror.mariadb.org/yum/{{ mariadb_version }}/fedora40-amd64"
+mariadb_redhat_repo: "https://mirror.mariadb.org/yum/{{ mariadb_version }}/rhel10-amd64"
 
 mariadb_pre_req_packages:
   - "epel-release"
